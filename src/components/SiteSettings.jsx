@@ -19,12 +19,12 @@ export default function SiteSettings({ open, onClose }) {
     if (open && settings) {
       setBannerUrl(settings.bannerUrl || '');
       setAvatarUrl(settings.avatarUrl || '');
-      setSiteName(settings.siteName || 'Writing Commission');
+      setSiteName(settings.siteName || 'NH commission');
       setSiteSub(settings.siteSub || '글 커미션 안내');
     } else if (open && !settings) {
       setBannerUrl('');
       setAvatarUrl('');
-      setSiteName('Writing Commission');
+      setSiteName('NH commission');
       setSiteSub('글 커미션 안내');
     }
   }, [open, settings]);
@@ -35,7 +35,7 @@ export default function SiteSettings({ open, onClose }) {
       await save({
         bannerUrl,
         avatarUrl,
-        siteName: siteName.trim() || 'Writing Commission',
+        siteName: siteName.trim() || 'NH commission',
         siteSub: siteSub.trim(),
       });
       onClose();
@@ -111,7 +111,7 @@ export default function SiteSettings({ open, onClose }) {
             <label>사이트 이름</label>
             <input
               type="text"
-              placeholder="Writing Commission"
+              placeholder="NH commission"
               value={siteName}
               onChange={(e) => setSiteName(e.target.value)}
             />

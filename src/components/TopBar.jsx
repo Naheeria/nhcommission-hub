@@ -23,7 +23,7 @@ export default function TopBar({ onOpenSettings }) {
 
   const bannerUrl = settings?.bannerUrl || '';
   const avatarUrl = settings?.avatarUrl || '';
-  const siteName = settings?.siteName || 'Writing Commission';
+  const siteName = settings?.siteName || 'NH commission';
   const siteSub = settings?.siteSub || '글 커미션 안내';
 
   const markClass = `brand-mark${avatarUrl ? ' has-image' : ''}`;
