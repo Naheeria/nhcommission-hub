@@ -207,7 +207,10 @@ body.admin-mode .admin-only { display: inline-flex !important; }
 @media (max-width: 640px) {
   .shell { padding: 16px 12px 60px; }
   .content-card { padding: 24px 20px; }
-  .topbar { padding: 16px 20px; }
+  .topbar { padding: 16px 20px; flex-direction: column; align-items: stretch; gap: 14px; }
+  .top-tools { justify-content: flex-end; }
+  .login-form { flex-wrap: wrap; }
+  .login-form input { flex: 1; min-width: 0; width: auto; }
   .sample-grid { grid-template-columns: 1fr 1fr; gap: 12px; }
   .sample-detail-title { font-size: 22px; }
   .field-row { grid-template-columns: 1fr; }
