@@ -4,6 +4,7 @@ import Tabs from './components/Tabs';
 import GuideView from './components/GuideView';
 import SamplesView from './components/SamplesView';
 import SlotView from './components/SlotView';
+import ReviewsView from './components/ReviewsView';
 import SiteSettings from './components/SiteSettings';
 import { useAuthContext } from './context/AuthContext';
 
@@ -33,7 +34,7 @@ export default function App() {
     const handleHash = () => {
       const hash = location.hash.replace('#', '').split('/');
       const tab = hash[0] || 'guide';
-      if (['guide', 'samples', 'slots'].includes(tab)) {
+      if (['guide', 'samples', 'slots', 'reviews'].includes(tab)) {
         setCurrentTab(tab);
         if (tab === 'samples' && hash[1]) {
           setCurrentSampleId(hash[1]);
@@ -75,6 +76,7 @@ export default function App() {
         <SamplesView currentSampleId={currentSampleId} onNavigate={navigateSample} />
       )}
       {currentTab === 'slots' && <SlotView />}
+      {currentTab === 'reviews' && <ReviewsView />}
 
       <div className="footnote">이 페이지는 검색엔진에 노출되지 않습니다.</div>
 
